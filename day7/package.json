@@ -1,0 +1,20 @@
+{
+  "name": "day7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "p1": "tsc && node dist/p1.js",
+    "p2": "tsc && node dist/p2.js",
+    "p1:test": "tsc && node dist/p1.js test",
+    "p2:test": "tsc && node dist/p2.js test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
